@@ -35,6 +35,7 @@ web/apps/team/node_modules/
 .tt/
 .code-context
 .opencode/
+.workbuddy/
 
 # Generated video outputs
 /videos/
